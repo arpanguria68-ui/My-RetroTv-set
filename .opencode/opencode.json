@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "F:/code project/CRT/crt-simulator/.opencode/get-shit-done/*": "allow"
+    },
+    "external_directory": {
+      "F:/code project/CRT/crt-simulator/.opencode/get-shit-done/*": "allow"
+    }
+  }
+}

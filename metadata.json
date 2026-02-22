@@ -1,0 +1,5 @@
+{
+  "name": "CRT Simulator",
+  "description": "A high-fidelity sonic and visual simulation of a heavy CRT TV warming up, featuring procedural audio generation for degaussing, flyback whine, and static bloom.",
+  "requestFramePermissions": []
+}
